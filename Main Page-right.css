@@ -1,0 +1,51 @@
+body
+{
+    background-color:purple;
+}
+h1
+{
+   color: white;
+   text-align: center;
+   text-shadow: 3px 2px 4px black;
+   font-size: 40px;
+}
+p.border1
+{
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    text-shadow: 2px 2px 2px rgb(3, 59, 15);
+    font-size: 20px;
+}
+h3
+{
+    text-align: center;
+    font-size: 28px;
+    text-shadow: 2px 2px 3px black;
+    
+}
+a
+{
+    text-decoration: none;
+    color: black;
+    text-shadow: 2px 2px 3px rgb(69, 74, 121);
+}
+p.introduction
+{
+    text-align: justify;
+    font-size: 25px;
+}
+h2
+{
+    text-decoration: underline;
+    text-shadow: 2px 2px 2px whitesmoke;
+    font-size: 30px;
+}
+img 
+{
+    height: 10px;
+}
+p
+{
+    font-size: 18px;
+}

@@ -1,0 +1,56 @@
+body
+{
+    background-color:whitesmoke;
+    background-image: url(Business\ Meeting.png);
+    background-position-y: center;
+    background-size: 2000px 2000px;
+}
+h1
+{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:rgb(54, 1, 54);
+    text-shadow: 2px 3px 4px rgb(124, 26, 26);
+}   
+h2
+{
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+    color:rgb(138, 12, 12);
+    text-shadow: 2px 2px 5px rgb(54, 1, 54);
+}
+hr
+{
+    border-width: 10px;
+    border-color: purple;
+}
+img
+{
+    height: 50px;
+}
+table
+{
+    text-align: center;
+    border-color: brown;
+    color:rgb(67, 23, 138);
+    text-shadow: 2px 2px 3px white;
+    border-style: hidden;
+    
+}
+a
+{
+    text-decoration: none;
+    color: black;
+    text-shadow: 2px 2px 3px rgb(69, 74, 121);
+}    
+h3
+{
+    color: rgb(65, 43, 4);
+    text-shadow: 3px 3px 5px red;
+    font-size: 50px;
+    text-align: right;
+}
